@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Reservation – Ayasans Restaurant</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar">
+      <div class="logo">Ayasans Restaurant</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a class="active" href="reservation.html">Reservation</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <h1 class="page-title">Reservations & Services</h1>
+  </header>
+
+  <main class="two-col-grid container">
+    <!-- Left: Services cards (inner Flex) -->
+    <section class="services">
+      <h2>Our Services</h2>
+
+      <article class="service-card">
+        <img src="images/reserve1.jpg" alt="Catering"/>
+        <div class="service-body">
+          <h3>Catering</h3>
+          <p>Full-service catering for your events with customizable menus.</p>
+          <button class="btn">Learn more</button>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <img src="images/reserve2.jpg" alt="Banquets"/>
+        <div class="service-body">
+          <h3>Banquets</h3>
+          <p>Elegant arrangements for weddings, corporate parties and more.</p>
+          <button class="btn">Learn more</button>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <img src="images/reserv3.jpg" alt="Delivery"/>
+        <div class="service-body">
+          <h3>Delivery</h3>
+          <p>Fast and fresh delivery to your door with eco-friendly packaging.</p>
+          <button class="btn">Learn more</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- Right: Reservation form (sidebar column) -->
+    <aside class="reservation-box">
+      <h2>Book a Table</h2>
+      <form class="res-form" action="#">
+        <label>Name <input type="text" placeholder="Your name" required></label>
+        <label>Phone <input type="tel" placeholder="+7 (___) ___-__-__" required></label>
+        <label>Date <input type="date" required></label>
+        <label>Time <input type="time" required></label>
+        <label>Guests <input type="number" min="1" value="2" required></label>
+        <button class="btn" type="submit">Reserve</button>
+      </form>
+      <p class="note">We’ll confirm your reservation via phone or SMS.</p>
+    </aside>
+  </main>
+
+  <footer class="footer">© 2025 Ayasans Restaurant — Flex + Grid</footer>
+</body>
+</html>
